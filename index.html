@@ -4,9 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Groupe Skynium</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://skynium.fr https://api.nexus.skynium.fr https://analytics.iris.skynium.fr; style-src 'self' https://skynium.fr; font-src 'self' https://skynium.fr data:; img-src 'self' data: https://skynium.fr https://api.nexus.skynium.fr https://analytics.iris.skynium.fr; connect-src 'self' https://api.nexus.skynium.fr https://analytics.iris.skynium.fr; manifest-src https://skynium.fr; frame-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; upgrade-insecure-requests">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="description" content="Le Groupe Skynium réunit l'assistance informatique de proximité, la création audiovisuelle et un laboratoire d'idées.">
+    <link rel="stylesheet" href="https://skynium.fr/ressources/style.css">
     <link rel="stylesheet" href="https://skynium.fr/ressources/fontawesome/css/all.min.css">
-        <link rel="stylesheet" href="ressources/style.css">
+    <link rel="stylesheet" href="ressources/style.css">
 
     <link rel="icon" type="image/png" href="https://skynium.fr/ressources/favicon/favicon-96x96.png" sizes="96x96" />
     <link rel="icon" type="image/svg+xml" href="https://skynium.fr/ressources/favicon/favicon.svg" />
@@ -342,8 +345,8 @@
                             <h4>Directeur de l'entreprise</h4>
                             <p>Étudiant en BUT R&T, je suis passionné par les infrastructures réseaux et l'auto-hébergement. Au sein du groupe, je pilote l'aspect technique et le développement de nos systèmes d'information. Mon ambition est de concevoir un écosystème technologique complet, avec pour rêve ultime la construction de la Skynium Arena. À mes yeux, Skynium est avant tout un projet d'entraide : le numérique peut être un vrai défi au quotidien, et mon but est de vous accompagner avec pédagogie. Je mets un point d'honneur à chercher des solutions concrètes et sur-mesure, sans me reposer sur l'IA. Mon engagement, c'est de prendre le temps nécessaire pour vraiment vous aider, plutôt que de vous livrer une simple liste de tâches expédiée.</p>
                             <div class="social-links">
-                                <a href="https://jonathan-balbas.groupe-skynium.com" target="_blank">Portfolio</a>
-                                <a href="https://www.linkedin.com/in/skynium" target="_blank">LinkedIn</a>
+                                <a href="https://jonathan-balbas.groupe-skynium.com" target="_blank" rel="noopener">Portfolio</a>
+                                <a href="https://www.linkedin.com/in/skynium" target="_blank" rel="noopener">LinkedIn</a>
                             </div>
                         </div>
                     </div>
@@ -357,8 +360,8 @@
                             <h4>Vice-Présidente</h4>
                             <p>Je suis une personne qui aime expérimenter, découvrir et apprendre de nouvelles choses. J'aime le dessin, l'écriture, la musique et le cinéma, mais aussi l'Histoire. Je me passionne pour les histoires racontées et les récits autant fictionnels que documentaires du monde entier. Actuellement étudiante en Animation 2D sur Valence, j'ai pour but de devenir réalisatrice de films d'animation. Cependant, je ne suis pas fermée à d'autres voies, je m'intéresse à d'autres domaines comme la fabrication d'objets artisanaux, qu'il s'agisse de décors ou de marionnettes par exemple. Il y a tout un tas de domaines que j'aimerai explorer, ce qui me permet de ne jamais rester sur une seule chose et de continuer à m'ouvrir à de nouvelles expériences</p>
                             <div class="social-links">
-                                <a href="http://lucille-pernaud.groupe-skynium.com" target="_blank">Portfolio</a>
-                                <a href="https://www.linkedin.com/in/lucille-pernaud-234b163b6/" target="_blank">LinkedIn</a>
+                                <a href="http://lucille-pernaud.groupe-skynium.com" target="_blank" rel="noopener">Portfolio</a>
+                                <a href="https://www.linkedin.com/in/lucille-pernaud-234b163b6/" target="_blank" rel="noopener">LinkedIn</a>
                             </div>
                         </div>
                     </div>
@@ -392,7 +395,7 @@
                         </div>
                     </div>
 
-                    <div class="form-group full" style="margin-top: 1rem;">
+                    <div class="form-group full st-7c348a62">
                         <label>Qui souhaitez-vous contacter ? *</label>
                         <div class="checkbox-group">
                             <label class="checkbox-item">
@@ -406,19 +409,19 @@
                         </div>
                     </div>
 
-                    <div class="form-group full" style="margin-top: 1rem; border-top: 1px solid #EAEAEA; padding-top: 1.5rem;">
+                    <div class="form-group full st-60ac19ac">
                         <label>Moyen de communication préféré *</label>
                         <div class="radio-group">
                             <label class="radio-item">
-                                <input type="radio" name="moyenCom" value="email" checked onchange="updateContactField()">
+                                <input type="radio" name="moyenCom" value="email" checked>
                                 Email
                             </label>
                             <label class="radio-item">
-                                <input type="radio" name="moyenCom" value="sms" onchange="updateContactField()">
+                                <input type="radio" name="moyenCom" value="sms">
                                 SMS
                             </label>
                             <label class="radio-item">
-                                <input type="radio" name="moyenCom" value="telephone" onchange="updateContactField()">
+                                <input type="radio" name="moyenCom" value="telephone">
                                 Téléphone
                             </label>
                         </div>
@@ -429,130 +432,24 @@
                         <input type="text" id="coordonneesValue" required placeholder="exemple@domaine.com">
                     </div>
 
+                    <div class="piege" aria-hidden="true">
+                        <label for="website">Ne pas remplir</label>
+                        <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+                    </div>
                     <button type="submit" class="btn-submit" id="submitBtn">Envoyer la demande</button>
+                    <p class="note-donnees">Votre message arrive dans notre outil de suivi, hébergé en France. Il sert seulement à vous répondre. <a href="https://skynium.fr/politiqueconfidentialite.html">Vos données</a>.</p>
                     <div id="formStatus" class="status-message"></div>
                 </form>
             </div>
         </section>
     </main>
 
-    <footer role="contentinfo" class="container">
-        <div>
-            <h3>Nos réseaux</h3>
-            <nav aria-label="Réseaux sociaux">
-                <ul>
-                    <li><a href="https://instagram.com/skynium"><i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagram</a></li>
-                    <li><a href="https://facebook.com/SkyniumRECONECT"><i class="fa-brands fa-facebook" aria-hidden="true"></i> Facebook</a></li>
-                    <li><a href="https://wa.me/33667225452"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp</a></li>
-                </ul>
-            </nav>
-        </div>
-        <div>
-            <h3>Informations</h3>
-            <nav aria-label="Informations légales">
-                <ul>
-                    <li><a href="https://skynium.fr/mentionslegales.html">Mentions Légales</a></li>
-                    <li><a href="https://skynium.fr/politiqueconfidentialite.html">Politique de Confidentialité</a></li>
-                    <li><a href="https://skynium.fr/accessibilite.html">Accessibilité : totalement conforme</a></li>
-                    <li><a href="https://skynium.fr/souverainete.html">Souveraineté Numérique</a></li>
-                    <li><a href="https://privacy.skynium.fr">Centre de Confidentialité</a></li>
-                    <li><a href="https://ecogreen.skynium.fr">SKYNIUM ECOGREEN</a></li>
-                    <li><a href="https://skynium.fr/plan-du-site.html">Plan du site</a></li>
-                    <li><a href="https://skynium.fr/horizon2027.html">Horizon 2027</a></li>
-                </ul>
-            </nav>
-        </div>
-        <div>
-            <h3>Contact</h3>
-            <p><a href="mailto:contact@skynium.fr"><i class="fa-solid fa-envelope" aria-hidden="true"></i> contact@skynium.fr</a></p>
-            <p><a href="tel:+33422235289"><i class="fa-solid fa-phone" aria-hidden="true"></i> +33 4 22 23 52 89</a></p>
-        </div>
-        <div class="footer-bottom">
-            &copy; 2026 Groupe Skynium. Tous droits réservés.
-        </div>
-    </footer>
 
-    <script src="ressources/skynium-data.js"></script>
+    <script src="https://skynium.fr/ressources/skynium-data.js"></script>
+    <script src="https://skynium.fr/ressources/app.js"></script>
 
-    <script>
-        function updateContactField() {
-            const moyenCom = document.querySelector('input[name="moyenCom"]:checked').value;
-            const label = document.getElementById('coordonneesLabel');
-            const input = document.getElementById('coordonneesValue');
-
-            if (moyenCom === 'email') {
-                label.textContent = 'Votre Email *';
-                input.placeholder = 'exemple@domaine.com';
-                input.type = 'email';
-            } else {
-                label.textContent = 'Votre numéro de téléphone *';
-                input.placeholder = '06 12 34 56 78';
-                input.type = 'tel';
-            }
-        }
-
-        // Soumission du formulaire
-        document.getElementById('contactForm').addEventListener('submit', async function(e) {
-            e.preventDefault();
-            
-            const btn = document.getElementById('submitBtn');
-            const statusDiv = document.getElementById('formStatus');
-            const contactJon = document.getElementById('contactJon').checked;
-            const contactLuc = document.getElementById('contactLuc').checked;
-
-            statusDiv.className = 'status-message';
-            statusDiv.style.display = 'none';
-
-            if (!contactJon && !contactLuc) {
-                statusDiv.textContent = 'Veuillez sélectionner au moins une personne à contacter (Jonathan ou Lucille).';
-                statusDiv.className = 'status-message error';
-                return;
-            }
-
-            const moyenComVal = document.querySelector('input[name="moyenCom"]:checked').value;
-
-            const formData = {
-                prenom: document.getElementById('prenom').value,
-                entreprise: document.getElementById('entreprise').value,
-                raison: document.getElementById('raison').value,
-                message: document.getElementById('message').value,
-                contactJon: contactJon,
-                contactLuc: contactLuc,
-                moyenCom: moyenComVal,
-                coordonnees: document.getElementById('coordonneesValue').value // Le nouveau champ
-            };
-
-            btn.textContent = 'Envoi en cours...';
-            btn.disabled = true;
-            btn.style.opacity = '0.7';
-
-            try {
-                const response = await fetch('https://api.skynium.fr/webhook/db79540f-17cf-41b5-928f-764483b5fb7b', {
-                    method: 'POST',
-                    headers: {
-                        'Content-Type': 'application/json',
-                    },
-                    body: JSON.stringify(formData)
-                });
-
-                if (response.ok) {
-                    statusDiv.textContent = 'Votre message a bien été envoyé !';
-                    statusDiv.className = 'status-message success';
-                    this.reset();
-                    updateContactField(); // Remet le champ coordonnees par defaut
-                } else {
-                    throw new Error('Erreur serveur');
-                }
-            } catch (error) {
-                statusDiv.textContent = 'Une erreur est survenue lors de l\'envoi. Veuillez réessayer plus tard.';
-                statusDiv.className = 'status-message error';
-            } finally {
-                btn.textContent = 'Envoyer la demande';
-                btn.disabled = false;
-                btn.style.opacity = '1';
-            }
-        });
-    </script>
+    <script src="ressources/contact.js"></script>
     <script src="https://api.nexus.skynium.fr/unify/unify.js" defer></script>
+    <script src="https://skynium.fr/ressources/unify-secours.js" defer></script>
 </body>
 </html>

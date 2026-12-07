@@ -1,0 +1,78 @@
+.ht { max-width: 1120px; margin: 0 auto; padding: 3rem 1.5rem 4rem; }
+.ht-head { text-align: center; margin-bottom: 2.5rem; }
+.ht-head h1 { color: var(--primary); font-size: 2.2rem; margin: 0 0 .8rem; line-height: 1.2; }
+.ht-head .accroche { color: #555; font-size: 1.05rem; line-height: 1.7; margin: 0 auto; max-width: 660px; }
+.ht-chiffres { display: flex; justify-content: center; flex-wrap: wrap; gap: .6rem; margin-top: 1.4rem; }
+.ht-chiffres span { background: #fff; border: 1px solid #ece9f5; border-radius: 50px; padding: 6px 14px; font-size: .85rem; color: #555; }
+.ht-chiffres strong { color: var(--primary); }
+
+.branche { margin-bottom: 3.5rem; }
+.branche-tete { display: flex; align-items: center; gap: 16px; padding: 1.4rem 1.6rem; border-radius: 16px; margin-bottom: 1.4rem; flex-wrap: wrap; }
+.branche-tete .ic { width: 52px; height: 52px; border-radius: 13px; background: rgba(255, 255, 255, .2); display: flex; align-items: center; justify-content: center; font-size: 1.4rem; flex-shrink: 0; }
+.branche-tete .b { flex: 1; min-width: 200px; }
+.branche-tete h2 { margin: 0; font-size: 1.45rem; }
+.branche-tete .a { font-size: .95rem; opacity: .92; margin-top: 3px; line-height: 1.55; }
+.branche-tete .compte { font-size: .82rem; opacity: .85; margin-top: 6px; }
+.branche-tete .lien-site { background: rgba(255, 255, 255, .22); padding: 8px 16px; border-radius: 50px; text-decoration: none; font-size: .85rem; font-weight: 600; white-space: nowrap; }
+.branche-tete .lien-site:hover { background: rgba(255, 255, 255, .34); }
+
+.colonnes { columns: 2 380px; column-gap: 1.2rem; }
+.carte { break-inside: avoid; display: inline-block; width: 100%; margin: 0 0 1.2rem; background: #fff; border: 1px solid #eee; border-top: 4px solid; border-radius: 14px; padding: 1.2rem 1.3rem; }
+.carte-tete { display: flex; gap: 12px; align-items: flex-start; }
+.carte-tete .ic { width: 42px; height: 42px; border-radius: 11px; display: flex; align-items: center; justify-content: center; font-size: 1.05rem; flex-shrink: 0; }
+.carte-tete .t { flex: 1; min-width: 0; }
+.carte-tete h3 { margin: 0; font-size: 1.08rem; color: var(--primary); line-height: 1.3; }
+.carte .a { font-size: .9rem; color: #555; line-height: 1.6; margin: .7rem 0 0; }
+.meta { display: flex; gap: .35rem; flex-wrap: wrap; margin-top: .35rem; }
+.badge { display: inline-block; padding: 2px 9px; border-radius: 50px; font-size: .7rem; font-weight: 700; }
+.lien-url { display: inline-flex; align-items: center; gap: 6px; margin-top: .8rem; font-size: .85rem; font-weight: 600; text-decoration: none; }
+.lien-url:hover { text-decoration: underline; }
+
+.arbre { list-style: none; margin: .9rem 0 0; padding: 0; }
+.arbre .arbre { margin: .35rem 0 0 1.05rem; padding-left: .9rem; border-left: 2px solid #ece9f5; }
+.noeud { margin: 0; padding: .3rem 0; }
+.noeud-l { display: flex; align-items: flex-start; gap: 9px; }
+.noeud-l .pt { width: 26px; height: 26px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: .72rem; flex-shrink: 0; margin-top: 1px; }
+.noeud-l .t { flex: 1; min-width: 0; }
+.noeud-l .n { font-weight: 700; font-size: .92rem; color: #222; }
+.noeud-l .n a { color: inherit; text-decoration: none; border-bottom: 1px dotted #aaa; }
+.noeud-l .n a:hover { color: var(--primary); border-bottom-color: var(--primary); }
+.noeud-l .s { font-size: .74rem; color: #777; margin-left: 6px; font-weight: 600; }
+.noeud-l .ac { font-size: .82rem; color: #666; line-height: 1.5; margin-top: 1px; }
+
+.liens { border-top: 1px solid #f2f2f2; padding-top: .7rem; margin-top: .9rem; }
+.liens-t { font-size: .7rem; text-transform: uppercase; letter-spacing: 1px; color: #888; font-weight: 700; margin-bottom: .4rem; }
+.lien-l { display: flex; gap: 7px; align-items: baseline; font-size: .82rem; color: #555; line-height: 1.55; margin-bottom: .25rem; flex-wrap: wrap; }
+.lien-l .lb { font-weight: 700; white-space: nowrap; }
+.lien-l .note { color: #888; font-style: italic; }
+
+.legende { background: #fff; border: 1px solid #eee; border-radius: 14px; padding: 1.5rem 1.7rem; margin: 3rem 0; }
+.legende h2 { font-size: 1.1rem; color: var(--primary); margin: 0 0 .4rem; }
+.legende > p { font-size: .9rem; color: #666; line-height: 1.65; margin: 0 0 1.2rem; }
+.legende-grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: .9rem; }
+.legende-item { display: flex; gap: 11px; align-items: flex-start; }
+.legende-item .ic { width: 30px; height: 30px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: .82rem; flex-shrink: 0; }
+.legende-item .n { font-size: .88rem; font-weight: 700; color: var(--primary); }
+.legende-item .d { font-size: .8rem; color: #777; line-height: 1.5; margin-top: 1px; }
+
+.vide { color: #888; font-size: .92rem; padding: .5rem 0; }
+.ht-note { text-align: center; color: #888; font-size: .85rem; margin-top: 3rem; line-height: 1.7; }
+.ht-etat { text-align: center; padding: 4rem 1.5rem; color: #888; }
+.ht-etat i { font-size: 2.5rem; display: block; margin-bottom: 1rem; color: #ccc; }
+@keyframes ht-tourne { to { transform: rotate(360deg); } }
+.ht-etat .spin { animation: ht-tourne 1s linear infinite; color: var(--secondary); }
+
+@media (max-width: 640px) {
+    .ht { padding: 2rem 1rem 3rem; }
+    .ht-head h1 { font-size: 1.6rem; }
+    .branche-tete { padding: 1.1rem 1.2rem; gap: 12px; }
+    .branche-tete h2 { font-size: 1.2rem; }
+    .arbre .arbre { margin-left: .6rem; padding-left: .7rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .ht-etat .spin { animation: none; }
+}
+@media print {
+    header, footer, #accessibility-button { display: none !important; }
+    .carte { border: 1px solid #ccc; }
+}
